@@ -1,0 +1,21 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Supabase temp/linked project info
+supabase/.temp/
+
+# Local config
+.claude/
+
+# Large IFC test files (use Git LFS if needed)
+*.ifc
+
+# OS junk
+Thumbs.db
+desktop.ini
